@@ -18,8 +18,12 @@ Thursday Afternoon:
 
 * Using the same format as the Tuesday email, at the top let everyone know that this is what will be going out tomorrow ask them reach out to us if there are any errors or should be additions. 
 
+* Note, that for the preventive maintenance blurb, we leave the preventive maintenance blurb in while also writing the individual blurb(s) for the machines getting maintenance that upcoming week with its specific details (date/times).
+
 Friday Morning (8:30 am): 
 
 * Send final e-mail to Beth and Haritha for approval. Beth and Haritha must approve before sending.
 
 * After you receive approval, send the e-mail to our users at 10AM (from the support email), again making sure plain text is enabled. 
+
+* After you send the email, add the Facility Updates to the ALCF website. 
